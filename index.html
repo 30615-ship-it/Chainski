@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chainski · ระบบ POS ร้านเสื้อผ้าแฟชั่น</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><span id="bn">Chainski</span><small>FASHION MAGAZINE STORE</small></div>
+  <input class="search" id="q" placeholder="ค้นหาสินค้า เช่น เดรส, เสื้อเชิ้ต…">
+  <button class="admbtn" id="ub">👤 เข้าสู่ระบบ</button><button class="admbtn" id="ab">⚙ หลังบ้าน</button><button class="cartbtn" id="cb">🛍 ตะกร้า (<span id="cc">0</span>)</button>
+</header>
+<section class="hero" id="hero">
+  <span class="tag" id="htag">DECEMBER ISSUE</span>
+  <h1 id="hh">what you finding for?</h1>
+  <p id="hp">ใช้โค้ด <b>MODE10</b> ลด 10% หรือ <b>VOGUE200</b> ลด ฿200 เมื่อซื้อครบ ฿1,500 · ส่งฟรีเมื่อครบ ฿1,500</p>
+</section>
+<div class="layout">
+  <main>
+    <div class="cats" id="cats"></div>
+    <div class="grid" id="grid"></div>
+  </main>
+  <aside id="cart">
+    <h2>ตะกร้าสินค้า <span id="cnt"></span></h2>
+    <div class="items" id="items"></div>
+    <div class="promo"><input id="code" placeholder="โค้ดส่วนลด"><button id="ap">ใช้โค้ด</button></div>
+    <div class="msg" id="msg"></div>
+    <div id="sum"></div>
+    <div class="pay"><button class="clr" id="clr">ล้างตะกร้า</button><button class="go" id="go">ชำระเงิน</button></div>
+  </aside>
+</div>
+<div class="adm" id="adm"></div>
+<div class="modal" id="md"><div class="rc" id="rc"></div></div>
+
+<script src="app.js"></script>
+</body>
+</html>
