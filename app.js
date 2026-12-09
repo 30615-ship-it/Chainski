@@ -11,19 +11,41 @@ const P=[
 {id:10,n:'ผ้าพันคอไหมพิมพ์ลาย',c:'เครื่องประดับ',p:690,e:'🧣',g:['#f3d3a0','#e08a4b'],ns:1},
 {id:11,n:'แว่นกันแดดทรงแคทอาย',c:'เครื่องประดับ',p:790,e:'🕶️',g:['#c9c3e6','#7a6fc0'],ns:1},
 {id:12,n:'Chainski Magazine · ฉบับพิเศษ',c:'นิตยสาร',p:259,e:'📖',g:['#f4c6c6','#c0394d'],ns:1,t:'ใหม่'},
-{id:13,n:'Chainski Magazine · Street Style',c:'นิตยสาร',p:219,e:'📰',g:['#cfd8e8','#64789e'],ns:1}
+{id:13,n:'Chainski Magazine · Street Style',c:'นิตยสาร',p:219,e:'📰',g:['#cfd8e8','#64789e'],ns:1},
+{id:14,n:'ชุดว่ายน้ำวันพีซสีขาว',c:'ชุดว่ายน้ำ',p:990,e:'👙',g:['#d4eef7','#4aa3c7'],s:'ร้อน',t:'ใหม่'},
+{id:15,n:'บิกินี่ลายเขตร้อน',c:'ชุดว่ายน้ำ',p:790,o:990,e:'👙',g:['#ffe0b5','#f08a5d'],s:'ร้อน',t:'ลด'},
+{id:16,n:'เสื้อกล้ามลินินสีครีม',c:'เสื้อ',p:450,e:'👚',g:['#f5ecd9','#d8c49a'],s:'ร้อน'},
+{id:17,n:'กางเกงขาสั้นผ้าฝ้ายสีฟ้า',c:'กางเกง',p:590,e:'🩳',g:['#cde6f7','#6aa6d6'],s:'ร้อน'},
+{id:18,n:'หมวกฟางปีกกว้าง',c:'หมวก',p:590,e:'👒',g:['#f4e3c1','#caa56a'],s:'ร้อน',ns:1},
+{id:19,n:'รองเท้าแตะหนังเรียบ',c:'รองเท้า',p:790,e:'🩴',g:['#ecd9c6','#b5865c'],s:'ร้อน',ns:1},
+{id:20,n:'เดรสสายเดี่ยวลายดอก',c:'เดรส',p:1290,e:'👗',g:['#ffd9e4','#e8788f'],s:'ร้อน'},
+{id:21,n:'เสื้อกันฝนใสทรงโอเวอร์ไซซ์',c:'เสื้อคลุม',p:890,e:'☔',g:['#d7eef0','#79b9c0'],s:'ฝน',t:'ใหม่'},
+{id:22,n:'รองเท้าบูทยางสีเหลือง',c:'รองเท้า',p:1290,e:'🥾',g:['#fff0a8','#e8b923'],s:'ฝน',ns:1},
+{id:23,n:'ร่มพับสีดำ',c:'เครื่องประดับ',p:390,e:'☂️',g:['#c8c8d4','#4a4a5e'],s:'ฝน',ns:1},
+{id:24,n:'กระเป๋ากันน้ำสะพายข้าง',c:'เครื่องประดับ',p:1190,e:'🎒',g:['#cfe0d6','#4f8a6b'],s:'ฝน',ns:1},
+{id:25,n:'ชุดกีฬากันน้ำ',c:'ชุดกีฬา',p:1490,e:'🏃',g:['#d3dcf5','#5b72c9'],s:'ฝน'},
+{id:26,n:'สเวตเตอร์ไหมพรมสีครีม',c:'เสื้อ',p:1190,e:'🧶',g:['#f6ead8','#d2b48c'],s:'หนาว',t:'ขายดี'},
+{id:27,n:'โค้ทขนแกะยาว',c:'เสื้อคลุม',p:3890,e:'🧥',g:['#e4d5c3','#9c7a56'],s:'หนาว',t:'ใหม่'},
+{id:28,n:'หมวกไหมพรมสีเทา',c:'หมวก',p:390,e:'🧢',g:['#dcdce4','#8a8aa0'],s:'หนาว',ns:1},
+{id:29,n:'ถุงมือหนังซับขน',c:'เครื่องประดับ',p:890,e:'🧤',g:['#e0c9b5','#7a4f32'],s:'หนาว',ns:1},
+{id:30,n:'ชุดนอนผ้าฟลีซ',c:'ชุดนอน',p:990,e:'🛌',g:['#e9dcf5','#a78bd0'],s:'หนาว'},
+{id:31,n:'รองเท้าบูทหนังหุ้มข้อ',c:'รองเท้า',p:2590,o:2990,e:'👢',g:['#d9c3ad','#6b4426'],s:'หนาว',t:'ลด',ns:1},
+{id:32,n:'ชุดวอร์มฟลีซ',c:'ชุดกีฬา',p:1590,e:'🏃',g:['#d5d9e0','#5c6475'],s:'หนาว'},
+{id:33,n:'รองเท้าผ้าใบสีขาว',c:'รองเท้า',p:1890,e:'👟',g:['#f1f1f1','#b9b9c2'],s:'ทุกฤดู',ns:1},
+{id:34,n:'ชุดนอนผ้าซาติน',c:'ชุดนอน',p:1290,e:'🛌',g:['#f5d8e0','#c47a93'],s:'ทุกฤดู'},
+{id:35,n:'เลกกิ้งออกกำลังกาย',c:'ชุดกีฬา',p:690,e:'🏋️',g:['#d8d0f0','#7c6bc0'],s:'ทุกฤดู'}
 ];
 let CATS=[];const mkCats=()=>{CATS=['ทั้งหมด',...new Set(P.filter(x=>!x.hide).map(x=>x.c))]};
 const SZ=['S','M','L'];
-const sel={};let cat='ทั้งหมด',q='',cart=[],disc=null;
+const sel={};let cat='ทั้งหมด',sea='',q='',cart=[],disc=null;
 const $=i=>document.getElementById(i);
 const B=n=>'฿'+n.toLocaleString('th-TH');
 
 function renderCats(){$('cats').innerHTML=CATS.map(c=>`<button class="cat ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('')}
 function renderGrid(){
-  const l=P.filter(x=>!x.hide&&(cat==='ทั้งหมด'||x.c===cat)&&x.n.toLowerCase().includes(q));
+  const l=P.filter(x=>!x.hide&&(!sea||x.s===sea)&&(cat==='ทั้งหมด'||x.c===cat)&&x.n.toLowerCase().includes(q));
   $('grid').innerHTML=l.length?l.map(x=>`<div class="p"><div class="art" style="background:linear-gradient(160deg,${x.g[0]},${x.g[1]})">${x.t?`<span class="badge">${x.t}</span>`:''}${x.e}</div>
-  <div class="info"><span class="c">${x.c}</span><span class="n">${x.n}</span>
+  <div class="info"><span class="c">${x.c}${SI[x.s]?' · '+SI[x.s]:''}</span><span class="n">${x.n}</span>
   ${x.ns||!CF.sizes?'':`<div class="sizes">${SZ.map(s=>`<button class="sz ${(sel[x.id]||'M')===s?'on':''}" data-id="${x.id}" data-s="${s}">${s}</button>`).join('')}</div>`}
   <div class="pr"><b>${B(x.p)}</b>${x.o?`<s>${B(x.o)}</s>`:''}</div>
   <button class="add" data-add="${x.id}">+ เพิ่มลงตะกร้า</button></div></div>`).join(''):'<div class="empty">ไม่พบสินค้า</div>';
@@ -94,9 +116,12 @@ $('go').onclick=()=>{
 };
 const HG=[['#1d1a1a','#7a2234','#b8324a'],['#0f2027','#203a43','#2c5364'],['#42275a','#734b6d','#d98ca3'],['#134e4a','#2f7d5b','#9bd1a8'],['#7c2d12','#c2410c','#f59e0b']];
 const CF0={bn:'Chainski',htag:'DECEMBER ISSUE',hh:'what you finding for?',hp:'ใช้โค้ด MODE10 ลด 10% หรือ VOGUE200 ลด ฿200 เมื่อซื้อครบ ฿1,500 · ส่งฟรีเมื่อครบ ฿1,500',hero:1,hc:0,ha:'left',cols:0,rad:16,ar:'4/5',acc:'',sizes:1,cl:0};
+const SMAP={1:'ร้อน',2:'ร้อน',3:'ทุกฤดู',4:'ร้อน',5:'ทุกฤดู',6:'ทุกฤดู',7:'หนาว',8:'หนาว',9:'ทุกฤดู',10:'หนาว',11:'ร้อน',12:'ทุกฤดู',13:'ทุกฤดู'};
+const SI={ร้อน:'☀️ ร้อน',ฝน:'🌧 ฝน',หนาว:'❄️ หนาว'};
+P.forEach(p=>{if(p.s===undefined)p.s=SMAP[p.id]||'ทุกฤดู'});
 const P0=JSON.stringify(P);let CF={...CF0};
-try{const s=JSON.parse(localStorage.getItem('chainski_cfg')||'null');if(s){Object.assign(CF,s.cf);if(s.products){P.length=0;P.push(...s.products)}}}catch(e){}
-const save=()=>{try{localStorage.setItem('chainski_cfg',JSON.stringify({cf:CF,products:P}))}catch(e){}};
+try{const s=JSON.parse(localStorage.getItem('chainski_cfg')||'null');if(s){Object.assign(CF,s.cf);if(s.products&&s.pv===2){P.length=0;P.push(...s.products)}}}catch(e){}
+const save=()=>{try{localStorage.setItem('chainski_cfg',JSON.stringify({cf:CF,products:P,pv:2}))}catch(e){}};
 const E=s=>String(s).replace(/[&'<>]/g,c=>'&#'+c.charCodeAt(0)+';');
 function apply(){
 $('bn').textContent=CF.bn;document.title=CF.bn+' · ระบบ POS ร้านเสื้อผ้าแฟชั่น';
@@ -124,7 +149,7 @@ ${S('cl','ตำแหน่งตะกร้า',[[0,'ด้านขวา'],
 ${c('sizes','แสดงปุ่มเลือกไซส์')}
 <label>สีหลัก<input type='color' data-k='acc' value='${CF.acc||'#b8324a'}'></label>
 <h4>จัดการสินค้า (${P.length})</h4>
-${P.map((p,i)=>`<div class='prow'><input data-pi='${i}' data-pf='e' value='${E(p.e)}' style='width:44px;text-align:center'><input class='nm2' data-pi='${i}' data-pf='n' value='${E(p.n)}'><input data-pi='${i}' data-pf='p' type='number' value='${p.p}' style='width:80px'><input data-pi='${i}' data-pf='c' value='${E(p.c)}' style='width:110px'><label style='padding:0'><input type='checkbox' data-pi='${i}' data-pf='hide' ${p.hide?'checked':''}>ซ่อน</label><button class='x' data-del='${i}'>🗑</button></div>`).join('')}
+${P.map((p,i)=>`<div class='prow'><input data-pi='${i}' data-pf='e' value='${E(p.e)}' style='width:44px;text-align:center'><input class='nm2' data-pi='${i}' data-pf='n' value='${E(p.n)}'><input data-pi='${i}' data-pf='p' type='number' value='${p.p}' style='width:80px'><input data-pi='${i}' data-pf='c' value='${E(p.c)}' style='width:110px'><select data-pi='${i}' data-pf='s' style='width:90px'>${['ร้อน','ฝน','หนาว','ทุกฤดู'].map(v=>`<option ${p.s===v?'selected':''}>${v}</option>`).join('')}</select><label style='padding:0'><input type='checkbox' data-pi='${i}' data-pf='hide' ${p.hide?'checked':''}>ซ่อน</label><button class='x' data-del='${i}'>🗑</button></div>`).join('')}
 <h4>สมาชิก (${Object.keys(MB).length})</h4>${Object.entries(MB).map(([e,m])=>`<div class='prow'><span class='nm2'>${E(m.name)}<br><small style='color:var(--mute)'>${E(e)} · ${m.pts} แต้ม · สมัคร ${m.at}</small></span><button class='x' data-dm='${E(e)}'>🗑</button></div>`).join('')||'<div class=empty>ยังไม่มีสมาชิก</div>'}<button class='b' id='addp'>+ เพิ่มสินค้าใหม่</button><button class='b r' id='rst'>รีเซ็ตทั้งหมดเป็นค่าเริ่มต้น</button>`;}
 $('adm').addEventListener('input',e=>{const t=e.target,k=t.dataset.k;
 if(k){CF[k]=t.type==='checkbox'?+t.checked:t.dataset.n?+t.value:t.value;apply();save()}
@@ -134,7 +159,7 @@ if(t.id==='ax')$('adm').classList.remove('on');
 if(t.dataset.hc!==undefined){CF.hc=+t.dataset.hc;admin();apply();save()}
 if(t.dataset.del!==undefined){P.splice(+t.dataset.del,1);admin();apply();save()}
 if(t.dataset.dm){delete MB[t.dataset.dm];if(U===t.dataset.dm){U=null;sv(UK,null)}sv(MK,MB);admin();upd();renderCart()}
-if(t.id==='addp'){P.push({id:Date.now(),n:'สินค้าใหม่',c:'เสื้อ',p:500,e:'👕',g:['#e5e5e5','#a0a0a0']});admin();apply();save()}
+if(t.id==='addp'){P.push({id:Date.now(),n:'สินค้าใหม่',c:'เสื้อ',p:500,e:'👕',g:['#e5e5e5','#a0a0a0'],s:'ทุกฤดู'});admin();apply();save()}
 if(t.id==='rst'){CF={...CF0};P.length=0;P.push(...JSON.parse(P0));admin();apply();save()}});
 $('ab').onclick=()=>{admin();$('adm').classList.add('on')};
 const MK='chainski_members',UK='chainski_user';
@@ -161,4 +186,8 @@ if(t.id==='lo'){U=null;sv(UK,null);upd();renderCart();$('md').classList.remove('
 if(t.id==='cl2')$('md').classList.remove('on')});
 $('md').addEventListener('click',e=>{if(e.target.id==='md')$('md').classList.remove('on')});
 $('ub').onclick=()=>{authUI('in');$('md').classList.add('on')};
+const SEAS=[['','ทุกฤดูกาล'],['ร้อน','☀️ ฤดูร้อน'],['ฝน','🌧 ฤดูฝน'],['หนาว','❄️ ฤดูหนาว']];
+function renderSeas(){$('seas').innerHTML=SEAS.map(([v,l])=>`<button class='cat ${sea===v?'on':''}' data-sea='${v}'>${l}</button>`).join('')}
+$('seas').onclick=e=>{const v=e.target.dataset.sea;if(v!==undefined){sea=v;renderSeas();renderGrid()}};
+renderSeas();
 apply();renderCart();upd();
